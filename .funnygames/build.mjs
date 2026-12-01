@@ -35,7 +35,7 @@ await rm('dist', { recursive: true, force: true });
 await mkdir('dist', { recursive: true });
 await writeFile('dist/.gdignore', '');
 // Import using the Web renderer; project.godot's native renderer remains unchanged.
-run(godot, ['--headless', '--editor', '--path', root, '--rendering-method', 'gl_compatibility', '--import', '--quit'], true);
+run(godot, ['--headless', '--editor', '--path', root, '--rendering-method', 'gl_compatibility', '--import'], true);
 for (const locale of ['en', 'uk']) {
   if (!(await readFile(`i18n/strings.${locale}.translation`)).length) throw new Error('CSV translations were not imported');
 }
