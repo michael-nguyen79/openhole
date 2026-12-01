@@ -7,3 +7,6 @@ out/
 CLAUDE.md
 .claude/
 OPENHOLE-SHIFT-PLAN.md
+
+# Immutable FunnyGames web release output
+/dist/
